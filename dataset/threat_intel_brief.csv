@@ -1,0 +1,16 @@
+Date_Observed,Source_Type,Threat_Actor,Target_Entity_Or_Brand,Sector,Indicator_Type,Defanged_IOC,Validation_Status,Admiralty_Rating,MITRE_ATT&CK
+2026-11-29,urlscan.io,Unattributed,HDFC Bank,BFSI,URL,hxxps://hdfc-bnk[.]org/,Active Phishing Cluster,B2,T1566.002
+2026-11-29,urlscan.io,Unattributed,HDFC Bank,BFSI,IPv4,45[.]198[.]0[.]79,Confirmed Hosting Infrastructure,B2,T1583.003
+2026-12-02,urlscan.io,Unattributed,HDFC Bank,BFSI,IPv4,2[.]26[.]150[.]179,Confirmed DNS Rotation IP,B2,T1583.003
+2026-11-29,urlscan.io,Unattributed,HDFC Bank Multi-Brand Cluster,BFSI,Domain,en-skinswap[.]com,Co-Hosted Phishing Infrastructure,B2,T1566.002
+2026-12-01,AlienVault OTX,Unattributed,HDFC Bank Multi-Brand Cluster,BFSI,Domain,cslichen[.]com,Co-Hosted Phishing Infrastructure,B2,T1566.002
+2026-11-23,Ransomware Leak Tracker,Blackout,Suzlon Energy Limited,Energy & Utilities,Domain,www[.]suzlon[.]com,Confirmed Incident (BSE/NSE/CERT-In),C2,T1486
+2026-12-01,Ransomware Leak Tracker,INCRansom,ANGLER Technologies,IT Services,Domain,angleritech[.]com,Unverified Leak Claim,C3,T1486
+2026-12-01,Ransomware Leak Tracker,Osiris,NXTDIGITAL Limited,Media & Telecom,Domain,nxtdigital[.]in,Unverified Leak Claim,D3,T1486
+2026-11-30,Ransomware Leak Tracker,The Gentlemen,Real Time Data Services Pvt Ltd,IT Services,Domain,myrealdata[.]in,Unverified Leak Claim,D3,T1486
+2026-11-27,Ransomware Leak Tracker,Rhysida,VC ERP Consulting Pvt Ltd,IT Services,Domain,vc-erp[.]com,Unverified Leak Claim,C3,T1486
+2026-11-25,Ransomware Leak Tracker,Qilin,Visual Birds Studio,Media & Entertainment,Domain,visualbirds[.]com,Unverified Leak Claim,C3,T1486
+2026-11-24,Ransomware Leak Tracker,PixelLeaks,IIM Raipur,Education,Domain,iimraipur[.]ac[.]in,Unverified Leak Claim,D3,T1486
+2026-11-24,Ransomware Leak Tracker,PixelLeaks,NKN Delhi PoP (NIC / MeitY),Government & Defense,Domain,nkn[.]gov[.]in,Unverified Leak Claim,D3,T1486
+2026-11-24,Ransomware Leak Tracker,PixelLeaks,Copperstone Clothing Company,Manufacturing,Domain,copperstoneclothing[.]com,Unverified Leak Claim,D3,T1486
+2026-11-22,Ransomware Leak Tracker,INCRansom,L&T Technology Services,IT Services,Domain,ltts[.]com,Denied / Uncorroborated Claim,C4,T1486
